@@ -28,7 +28,6 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![DSA](https://img.shields.io/badge/DSA-FF6B6B?style=for-the-badge&logo=leetcode&logoColor=white)
 
----
 <div align="center">
 
 <img height="180em" src="https://github-readme-stats.vercel.app/api?username=vikashsingh2431408-hub&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d0d16&title_color=00e5a0&icon_color=6c63ff&text_color=c9d1d9"/>
@@ -46,7 +45,6 @@
 [![LeetCode Stats](https://leetcard.jacoblin.cool/vikashsingh2006?theme=dark&font=Fira%20Code&ext=heatmap&border=0&radius=12)](https://leetcode.com/u/vikashsingh2006/)
 
 </div>
----
 
 
 ## Profile Views
@@ -71,7 +69,6 @@
 
 </div>
 
----
 
 <div align="center">
 
